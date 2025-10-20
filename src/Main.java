@@ -15,7 +15,7 @@ public class Main {
     private static void createGame() {
         Scanner scanner = new Scanner(System.in);
         Random random = new Random();
-        int randomNumber = random.nextInt(10);
+        int randomNumber = random.nextInt(11);
         int number;
         System.out.println("\nМы загадали число. Ваша цель его отгадать. У вас будет три попытки, удачи =)");
         byte yesOrNo = 1;
@@ -27,7 +27,7 @@ public class Main {
             if (number == randomNumber) {
                 System.out.println("Вы выйграли!\nПовторить игру еще раз? 1 - да/0 - нет");
                 yesOrNo = scanner.nextByte();
-                randomNumber = random.nextInt(10);
+                randomNumber = random.nextInt(11);
                 count = 0;
                 if (yesOrNo == 1) {
                     System.out.println("Мы загадали число. Ваша цель его отгадать. У вас будет три попытки, удачи =)");
@@ -38,7 +38,7 @@ public class Main {
             else if (count == 3) {
                 System.out.println("Вы проиграли =(\nПовторить игру еще раз? 1 - да/0 - нет");
                 yesOrNo = scanner.nextByte();
-                randomNumber = random.nextInt(10);
+                randomNumber = random.nextInt(11);
                 count = 0;
                 if (yesOrNo == 1) {
                     System.out.println("Мы загадали число. Ваша цель его отгадать. У вас будет три попытки, удачи =)");
